@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "published_at_utc": "2026-11-29T03:03:50.206648Z",
-  "observed_at_utc": "2026-11-29T03:02:57Z",
-  "data_age_seconds": 53,
+  "published_at_utc": "2026-11-29T05:20:51.257777Z",
+  "observed_at_utc": "2026-11-29T05:20:12Z",
+  "data_age_seconds": 39,
   "rain_sensor": "tipping_bucket",
   "rainfall": {
     "rate_mm_per_hour": 0.0,
@@ -14,23 +14,23 @@
     "yearly_mm": 660.2
   },
   "outdoor": {
-    "temperature_c": 19.2,
-    "feels_like_c": 19.2,
-    "apparent_temperature_c": 15.2,
-    "dew_point_c": 8.3,
-    "humidity_percent": 49
+    "temperature_c": 19.4,
+    "feels_like_c": 19.4,
+    "apparent_temperature_c": 18.2,
+    "dew_point_c": 8.7,
+    "humidity_percent": 50
   },
   "wind": {
-    "speed_kmh": 18.4,
-    "gust_kmh": 22.0,
-    "direction_degrees": 280
+    "speed_kmh": 4.7,
+    "gust_kmh": 7.2,
+    "direction_degrees": 353
   },
   "pressure": {
-    "relative_hpa": 1018.3,
-    "absolute_hpa": 1012.2
+    "relative_hpa": 1018.1,
+    "absolute_hpa": 1012.0
   },
   "solar": {
-    "irradiance_w_m2": 1413.4,
-    "uv_index": 13
+    "irradiance_w_m2": 713.4,
+    "uv_index": 6
   }
 }
